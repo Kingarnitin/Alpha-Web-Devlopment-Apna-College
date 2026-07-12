@@ -1,0 +1,53 @@
+p{
+    border-radius: 50px;
+
+    border-bottom-right-radius: 30px;
+}
+
+h1{
+    width: 100px;
+    height: 100px;
+    border: 4px solid black;
+    border-radius: 10%;
+    
+    border-top-right-radius: 30px;
+}
+p{
+    color: red;
+    width: 300px;
+    height: 150px;
+    border: 5px solid black;
+    
+    border-radius: 20px;
+    border-bottom-left-radius: 70%;
+
+}
+
+/* Video 6) Padding IN CSS  */
+
+.button{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    color: red;
+ 
+    border: 3px solid red;
+    /* padding: 30px; //All side apply Padding  */
+   /* //Two side apply Top&Bottom or Left&Right    */
+    padding: 10px 30px;
+    /* //Top or Left&Right or Bottom */
+     padding:  10px 30px 30px;
+     /* //Top or right or bottom or left  */
+     padding: 10px 30px 30px 30px;
+
+
+     /* Video 07) Margin  */
+    /* All side margin apply   */
+     margin:30px; 
+     /* Apply Left & Bottom | or Left & Right  */
+     margin: 40px 50px;
+/* //Apply on left | left and Right | Bottom  */
+     margin: 10px 50px 20px;
+     /* All side apply Different margin on basis of applying that perticular margin */
+     margin: 20px 20px 20px 20px;
+}

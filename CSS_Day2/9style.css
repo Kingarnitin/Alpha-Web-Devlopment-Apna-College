@@ -1,0 +1,36 @@
+/* Descendant Selector */
+p + h3{
+    text-decoration: underline;
+}
+/* 
+.upvote +  button{
+    color: red;
+} */
+
+/* Child Combinator */
+/* Only one Child Apply Child Combinator selector not all element direct access only one child access first there problem use Descentant Selector  */
+span > button{
+    color: red;
+    background-color: darksalmon ;
+}
+
+
+/* nav >  a{
+    color: red;
+} */
+  
+
+/* Attribut e Selector */
+ input[type="text"]{
+    color: rgb(15, 238, 63);
+ }
+
+ input[type="password"]{
+    color: green;
+ }
+ input[type="password"]{
+    background-color: rgb(23, 235, 235);
+ }
+ input[type]{
+    background-color: rgb(215, 159, 168) ;
+ }

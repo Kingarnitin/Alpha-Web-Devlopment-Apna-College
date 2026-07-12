@@ -1,0 +1,14 @@
+h1{
+    text-align: center;
+    border: solid black;
+    width: 90%;
+    font-weight: normal;
+}
+h2{
+    text-align: start;
+    font-weight: 400;
+}
+p{
+    text-align: justify;
+    font-weight: 700;
+}

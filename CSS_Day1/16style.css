@@ -1,0 +1,28 @@
+a{
+    text-decoration: none;
+    color: rgb(0, 128, 0);
+}
+p{
+    background-color: #964B00;
+    color: red;
+    line-height: 30px;
+    text-align: center;
+}
+h1{
+    text-align: center;
+    text-decoration: red wavy underline  ;
+}
+h3{
+color: black;
+text-align: center;
+}
+button{
+    background-color: white;
+    color: blueviolet;
+}
+textarea{
+    color: #000000;
+}
+span{
+    text-decoration: underline;
+}

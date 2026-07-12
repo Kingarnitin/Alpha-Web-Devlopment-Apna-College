@@ -1,0 +1,52 @@
+/* div{
+    height: 300px;
+    width: 300px;
+
+    padding: 10%;
+    margin: 10%;
+
+    background-color: pink;
+    border: 7 px solid black ;
+     
+}
+ */
+
+*{
+    text-align: center;
+}
+ /* Video 4 Border Property CSS */
+ 
+ div { 
+    margin: 30px;
+    width: 300px;
+    height: 300px;
+    /* border-width: 5px;
+    border-style: dashed;
+    border-color: aqua;
+ } */
+
+
+/* 
+ Short Form of Border Use 
+ Width|Style|Color */
+border: 7px solid red;
+
+ }
+
+ h1{
+    border-width: 2px;
+    border-style: dashed;
+    border-color: green;  
+
+    /* border: 2px dashed green; */
+ }
+ 
+
+ /* //To Control Border Individual Side To Control How  */
+/* div{
+    border: 5px solid yellow;
+    border-left: dashed red 10px;
+
+} */
+
+

@@ -1,0 +1,25 @@
+h1{
+    text-align: center;
+    border: solid black;
+    width: 90%;
+    font-weight: normal;
+
+    text-decoration: wavy red underline;
+    text-decoration-style: wavy;
+}
+h2{
+    text-align: start;
+    font-weight: 400;
+    
+    text-decoration:double pink line-through;
+}
+h3{
+    text-align: justify;
+    font-weight: 700;
+
+    text-decoration: dotted   blue overline;
+}
+
+a{
+    text-decoration: none;
+}

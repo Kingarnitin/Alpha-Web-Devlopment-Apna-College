@@ -1,0 +1,16 @@
+h1{
+    /* font-weight: normal;
+    font-weight: bold;
+    font-weight: 400;
+    font-weight: 700; */
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+h2{
+    font-size: 50px;
+    font-style: italic;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif       , Tahoma, Geneva, Verdana, sans-serif, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}

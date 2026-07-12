@@ -1,0 +1,18 @@
+h1{
+    color: red;
+}
+
+
+/* 
+#myID{
+    background-color: rgb(43, 220, 208);
+    color: red;
+} */
+
+div#myID p {
+    color: rgb(236, 136, 151);
+}
+/* correct above Uper Formate */
+
+
+div[id="myID"] p { color: rgb(236, 136, 151); }

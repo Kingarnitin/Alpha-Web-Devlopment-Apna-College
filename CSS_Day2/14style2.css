@@ -1,0 +1,14 @@
+h3{
+    background-color: blue;
+}
+
+/* 
+Selector Specificity Rule for CSS Selector 
+
+1)id > Class > Element 
+2)more Selector Better use for apply CSS> less Selector 
+3)if Specificity same ==> cascading Apply to select Last CSS property Apply in CSS use and last property apply in CSS and link reference for Head Tag 
+
+Inline Specificity Most Power Other than any Property 
+There any apply inline CSS there no Style and CSS Style Property Apply directly apply INLINE CSS STYLE DIRECTLY 
+1)Inline CSS > id > Class > Element  */

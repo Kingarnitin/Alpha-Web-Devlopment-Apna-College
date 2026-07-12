@@ -1,0 +1,20 @@
+
+
+h1{
+
+    /* h1 is Block Element there are Give all space to required  */
+
+    /* span is inline elemet there are only Specific size and space give of the basis of element  */
+    display: inline;
+    background-color: yellowgreen;
+}
+
+span{
+
+
+    display: block;
+    background-color: aliceblue;
+}
+
+/* Threre Help Of CSS are any Element are Converted in any Type like Inline and Block 
+Any Type of Element are Converted each other type using CSS  Proprty  */

@@ -1,0 +1,28 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    color: red !important;
+    background-color: pink;
+}
+
+h1{
+    color: #1292ed !important;
+}
+
+
+button{
+    background-color: black;
+    color: white;
+}
+
+.userbtn{
+    background-color: aqua;
+}
+/* 
+Video 18 Important Property 
+There most High   Property is Important than other not  any property
+
+Limited used there  not any css Property Change any CSS Style */
+

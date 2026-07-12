@@ -1,0 +1,24 @@
+/* Pseudo Element  */
+
+h1::first-letter{
+color: red;
+}
+
+p::first-line{
+    color: red;
+    background-color: rgb(156, 156, 216);
+}
+p::selection{
+background-color: yellow;  }
+
+
+
+/* Video 15 Cascading &Soecificity  */
+h3{
+    background-color: yellow; 
+}
+
+/* //There CSS Property Last Apply they are Assign value In Last  */
+h3{
+    background-color: rgb(16, 212, 29);
+}

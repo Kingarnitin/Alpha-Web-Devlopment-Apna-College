@@ -1,0 +1,13 @@
+h1{
+    text-align: center;
+    border: solid black 10px;
+    width: 90%;
+}
+h2{
+    
+    text-align: end;
+    text-align: start;
+}
+p{
+    text-align: justify;
+}

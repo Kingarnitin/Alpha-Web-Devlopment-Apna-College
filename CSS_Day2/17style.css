@@ -1,0 +1,25 @@
+  div{
+    background-color:yellow
+    ;
+  }
+
+  form{
+    background-color: red;
+  }
+  p{
+    background-color: blue;
+  }
+
+
+  /* Input and Button are Bydefault Not inherit Property they are set inhearite property to apply Inheritance */
+
+  input{
+    background-color: pink;
+  }
+  button{
+    background-color: inherit;
+  }
+
+  button:hover{
+    background-color: blue;
+  }

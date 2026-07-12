@@ -1,0 +1,46 @@
+/* #mainTopic{
+    background-color: blue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+} */
+
+*{
+    text-align: center;
+    
+}
+
+
+body p{
+    background-color: rgb(48, 46, 46);
+    color: cornflowerblue;
+}
+
+
+div button{
+    background-color: purple;
+    color: azure;
+}
+
+button:hover{
+    background-color: yellow;
+    color: blue;
+}
+
+p:nth-child(odd){
+color: yellow;
+}
+
+h1::first-letter{
+    color: red;
+}
+
+input[type="checkbox"]:checked + label {
+    color: rgb(232, 18, 15);
+}
+#yes:checked+label{
+    color: red;
+}
+
+ul{
+    text-align: center;
+
+}
